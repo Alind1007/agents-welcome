@@ -1,0 +1,17 @@
+{
+  "repo": "pandas-dev/pandas",
+  "about": "Data analysis library",
+  "languages": [
+    "Python"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not stated",
+  "disclosure": "required",
+  "pr_text": "human-written",
+  "rules": [
+    "Name the tool, model and version.",
+    "Run the project's pandas-review check before asking for review."
+  ],
+  "policy": "https://github.com/pandas-dev/pandas/blob/HEAD/doc/source/development/contributing.rst",
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,18 @@
+{
+  "repo": "zulip/zulip",
+  "about": "Team chat",
+  "languages": [
+    "Python",
+    "TypeScript"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "human review required",
+  "disclosure": "not stated",
+  "pr_text": "not stated",
+  "rules": [
+    "Do not point an LLM at the code to look for problems.",
+    "Do not post AI-written messages in the community chat."
+  ],
+  "policy": "https://github.com/zulip/zulip/blob/HEAD/CONTRIBUTING.md",
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,18 @@
+{
+  "repo": "python/cpython",
+  "about": "The Python language",
+  "languages": [
+    "C",
+    "Python"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not stated",
+  "disclosure": "requested",
+  "pr_text": "not stated",
+  "rules": [
+    "Issues labelled \"easy\" are reserved for work without AI.",
+    "Never weaken a test to make it pass."
+  ],
+  "policy": "https://github.com/python/devguide/blob/HEAD/getting-started/ai-tools.rst",
+  "checked": "2026-12-23"
+}

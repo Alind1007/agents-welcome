@@ -1,0 +1,17 @@
+{
+  "repo": "vitejs/vite",
+  "about": "Frontend build tool",
+  "languages": [
+    "TypeScript"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not stated",
+  "disclosure": "not stated",
+  "pr_text": "human-written",
+  "rules": [
+    "Only submit work you understand and can explain.",
+    "You can work on an open issue without asking first."
+  ],
+  "policy": "https://github.com/vitejs/vite/blob/HEAD/CONTRIBUTING.md",
+  "checked": "2026-12-23"
+}

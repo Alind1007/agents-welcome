@@ -1,0 +1,18 @@
+{
+  "repo": "rollup/rollup",
+  "about": "JavaScript bundler",
+  "languages": [
+    "JavaScript",
+    "Rust"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not stated",
+  "disclosure": "required",
+  "pr_text": "AI allowed if labelled",
+  "rules": [
+    "Bug fixes need a regression test and must matter to real users.",
+    "AI-written PRs get less maintainer feedback."
+  ],
+  "policy": "https://github.com/rollup/rollup/blob/HEAD/AGENTS.md",
+  "checked": "2026-12-23"
+}

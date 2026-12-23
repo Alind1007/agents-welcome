@@ -1,0 +1,17 @@
+{
+  "repo": "llvm/llvm-project",
+  "about": "Compiler infrastructure",
+  "languages": [
+    "C++"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "human review required",
+  "disclosure": "required",
+  "pr_text": "human-written",
+  "rules": [
+    "LLMs may not be used on good first issues.",
+    "Start small enough to understand fully."
+  ],
+  "policy": "https://github.com/llvm/llvm-project/blob/HEAD/llvm/docs/AIToolPolicy.md",
+  "checked": "2026-12-23"
+}

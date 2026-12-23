@@ -1,0 +1,18 @@
+{
+  "repo": "numpy/numpy",
+  "about": "Array computing library",
+  "languages": [
+    "Python",
+    "C"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not stated",
+  "disclosure": "required",
+  "pr_text": "human-written",
+  "rules": [
+    "Say which tools were used, how, and which parts they wrote.",
+    "PRs without the disclosure are rejected."
+  ],
+  "policy": "https://github.com/numpy/numpy/blob/HEAD/doc/source/dev/ai_policy.rst",
+  "checked": "2026-12-23"
+}

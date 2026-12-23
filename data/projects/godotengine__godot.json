@@ -1,0 +1,16 @@
+{
+  "repo": "godotengine/godot",
+  "about": "Game engine",
+  "languages": [
+    "C++"
+  ],
+  "ai_assisted": "limited",
+  "autonomous_agents": "not allowed",
+  "disclosure": "required",
+  "pr_text": "human-written",
+  "rules": [
+    "You must write substantial parts of the code yourself."
+  ],
+  "policy": "https://github.com/godotengine/godot/blob/HEAD/CONTRIBUTING.md",
+  "checked": "2026-12-23"
+}

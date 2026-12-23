@@ -1,0 +1,17 @@
+{
+  "repo": "mastodon/mastodon",
+  "about": "Social network server",
+  "languages": [
+    "Ruby"
+  ],
+  "ai_assisted": "discouraged",
+  "autonomous_agents": "not allowed",
+  "disclosure": "required",
+  "pr_text": "human-written",
+  "rules": [
+    "Discussions are for humans only.",
+    "Add an Assisted-by line to the commit message."
+  ],
+  "policy": "https://github.com/mastodon/.github/blob/HEAD/AI_POLICY.md",
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,17 @@
+{
+  "repo": "ohmyzsh/ohmyzsh",
+  "about": "Zsh configuration framework",
+  "languages": [
+    "Shell"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not stated",
+  "disclosure": "requested",
+  "pr_text": "not stated",
+  "rules": [
+    "Say what problem you are solving and how you tested it.",
+    "Small changes are preferred."
+  ],
+  "policy": "https://github.com/ohmyzsh/ohmyzsh/blob/HEAD/CONTRIBUTING.md",
+  "checked": "2026-12-23"
+}

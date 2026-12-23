@@ -1,0 +1,17 @@
+{
+  "repo": "oxc-project/oxc",
+  "about": "JavaScript tooling",
+  "languages": [
+    "Rust"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "human review required",
+  "disclosure": "required",
+  "pr_text": "not stated",
+  "rules": [
+    "Include the model name, version and reasoning effort.",
+    "Repeated low-quality PRs lead to a ban."
+  ],
+  "policy": "https://github.com/oxc-project/oxc/blob/HEAD/AGENTS.md",
+  "checked": "2026-12-23"
+}

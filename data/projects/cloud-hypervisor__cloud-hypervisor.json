@@ -1,0 +1,17 @@
+{
+  "repo": "cloud-hypervisor/cloud-hypervisor",
+  "about": "Virtual machine monitor",
+  "languages": [
+    "Rust"
+  ],
+  "ai_assisted": "limited",
+  "autonomous_agents": "not allowed",
+  "disclosure": "requested",
+  "pr_text": "not stated",
+  "rules": [
+    "Large or complex logic must be written by the contributor.",
+    "No bot-driven PRs."
+  ],
+  "policy": "https://github.com/cloud-hypervisor/cloud-hypervisor/blob/HEAD/CONTRIBUTING.md",
+  "checked": "2026-12-23"
+}

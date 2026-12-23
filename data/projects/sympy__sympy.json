@@ -1,0 +1,17 @@
+{
+  "repo": "sympy/sympy",
+  "about": "Symbolic maths library",
+  "languages": [
+    "Python"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "human review required",
+  "disclosure": "required",
+  "pr_text": "AI allowed if labelled",
+  "rules": [
+    "Fill in the AI disclosure section with the files or lines involved.",
+    "Follow its rule for marking PRs that an agent opens."
+  ],
+  "policy": "https://github.com/sympy/sympy/blob/HEAD/AGENTS.md",
+  "checked": "2026-12-23"
+}

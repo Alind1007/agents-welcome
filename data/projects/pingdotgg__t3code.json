@@ -1,0 +1,19 @@
+{
+  "repo": "pingdotgg/t3code",
+  "about": "Desktop app for coding agents",
+  "languages": [
+    "TypeScript"
+  ],
+  "ai_assisted": "limited",
+  "autonomous_agents": "not stated",
+  "disclosure": "required",
+  "pr_text": "not stated",
+  "rules": [
+    "Bug fixes from daily users only",
+    " no new features from outside.",
+    "At most 3 open PRs per person.",
+    "Repeated pings can lead to a ban."
+  ],
+  "policy": "https://github.com/pingdotgg/t3code/blob/HEAD/CONTRIBUTING.md",
+  "checked": "2026-12-23"
+}

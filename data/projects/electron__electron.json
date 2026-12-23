@@ -1,0 +1,17 @@
+{
+  "repo": "electron/electron",
+  "about": "Desktop app framework",
+  "languages": [
+    "C++",
+    "TypeScript"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "human review required",
+  "disclosure": "not stated",
+  "pr_text": "not stated",
+  "rules": [
+    "Unreviewed AI output is declined."
+  ],
+  "policy": "https://github.com/electron/governance/blob/HEAD/policy/ai.md",
+  "checked": "2026-12-23"
+}

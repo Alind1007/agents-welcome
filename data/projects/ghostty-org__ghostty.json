@@ -1,0 +1,17 @@
+{
+  "repo": "ghostty-org/ghostty",
+  "about": "Terminal emulator",
+  "languages": [
+    "Zig"
+  ],
+  "ai_assisted": "limited",
+  "autonomous_agents": "human review required",
+  "disclosure": "required",
+  "pr_text": "not stated",
+  "rules": [
+    "No AI-made images, audio or video.",
+    "Poor AI contributions go on a public block list."
+  ],
+  "policy": "https://github.com/ghostty-org/ghostty/blob/HEAD/AI_POLICY.md",
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,17 @@
+{
+  "repo": "denoland/deno",
+  "about": "JavaScript runtime",
+  "languages": [
+    "Rust"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not stated",
+  "disclosure": "required",
+  "pr_text": "not stated",
+  "rules": [
+    "Undisclosed AI use gets a PR rejected.",
+    "Several low-value PRs or comments can lead to a ban."
+  ],
+  "policy": "https://github.com/denoland/deno/blob/HEAD/.github/CONTRIBUTING.md",
+  "checked": "2026-12-23"
+}

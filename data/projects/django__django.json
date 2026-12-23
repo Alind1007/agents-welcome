@@ -1,0 +1,17 @@
+{
+  "repo": "django/django",
+  "about": "Web framework",
+  "languages": [
+    "Python"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not stated",
+  "disclosure": "required",
+  "pr_text": "not stated",
+  "rules": [
+    "Do not request automated AI reviews on the PR.",
+    "Run the full test suite."
+  ],
+  "policy": "https://github.com/django/django/blob/HEAD/docs/internals/contributing/writing-code/submitting-patches.txt",
+  "checked": "2026-12-23"
+}

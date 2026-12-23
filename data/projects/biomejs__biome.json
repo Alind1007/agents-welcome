@@ -1,0 +1,16 @@
+{
+  "repo": "biomejs/biome",
+  "about": "Web toolchain",
+  "languages": [
+    "Rust"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not stated",
+  "disclosure": "required",
+  "pr_text": "human-written",
+  "rules": [
+    "Say how much of the work was AI-assisted."
+  ],
+  "policy": "https://github.com/biomejs/biome/blob/HEAD/CONTRIBUTING.md",
+  "checked": "2026-12-23"
+}

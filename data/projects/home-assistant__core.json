@@ -1,0 +1,17 @@
+{
+  "repo": "home-assistant/core",
+  "about": "Home automation",
+  "languages": [
+    "Python"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not allowed",
+  "disclosure": "not stated",
+  "pr_text": "not stated",
+  "rules": [
+    "Use the issue and PR templates.",
+    "Do not use AI to answer maintainers' questions."
+  ],
+  "policy": "https://github.com/home-assistant/core/blob/HEAD/AI_POLICY.md",
+  "checked": "2026-12-23"
+}

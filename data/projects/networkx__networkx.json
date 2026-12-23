@@ -1,0 +1,16 @@
+{
+  "repo": "networkx/networkx",
+  "about": "Graph library",
+  "languages": [
+    "Python"
+  ],
+  "ai_assisted": "limited",
+  "autonomous_agents": "not allowed",
+  "disclosure": "not stated",
+  "pr_text": "not stated",
+  "rules": [
+    "Fully automated issues and PRs can get an account blocked."
+  ],
+  "policy": "https://github.com/networkx/networkx/blob/HEAD/CONTRIBUTING.rst",
+  "checked": "2026-12-23"
+}

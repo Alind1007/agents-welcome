@@ -1,0 +1,17 @@
+{
+  "repo": "vercel/next.js",
+  "about": "React framework",
+  "languages": [
+    "JavaScript",
+    "Rust"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "human review required",
+  "disclosure": "not stated",
+  "pr_text": "human-written",
+  "rules": [
+    "Only Vercel's own members may use an agent to open issues or comment."
+  ],
+  "policy": "https://github.com/vercel/next.js/blob/HEAD/.github/pull_request_template.md",
+  "checked": "2026-12-23"
+}

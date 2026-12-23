@@ -1,0 +1,16 @@
+{
+  "repo": "opencv/opencv",
+  "about": "Computer vision library",
+  "languages": [
+    "C++"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not allowed",
+  "disclosure": "required",
+  "pr_text": "AI allowed if labelled",
+  "rules": [
+    "Keep AI text in a labelled section or quote block, with human comments."
+  ],
+  "policy": "https://github.com/opencv/opencv/blob/HEAD/AI_POLICY.md",
+  "checked": "2026-12-23"
+}

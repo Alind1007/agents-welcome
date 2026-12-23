@@ -1,0 +1,17 @@
+{
+  "repo": "pytorch/pytorch",
+  "about": "Machine learning framework",
+  "languages": [
+    "Python",
+    "C++"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not allowed",
+  "disclosure": "required",
+  "pr_text": "AI allowed if labelled",
+  "rules": [
+    "Keep AI text in a labelled section or quote block, with human comments."
+  ],
+  "policy": "https://github.com/pytorch/pytorch/blob/HEAD/AI_POLICY.md",
+  "checked": "2026-12-23"
+}

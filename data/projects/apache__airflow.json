@@ -1,0 +1,17 @@
+{
+  "repo": "apache/airflow",
+  "about": "Workflow scheduler",
+  "languages": [
+    "Python"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not stated",
+  "disclosure": "required",
+  "pr_text": "not stated",
+  "rules": [
+    "There is a limit on open PRs per person.",
+    "Remove unrelated changes before asking for review."
+  ],
+  "policy": "https://github.com/apache/airflow/blob/HEAD/contributing-docs/05_pull_requests.rst",
+  "checked": "2026-12-23"
+}

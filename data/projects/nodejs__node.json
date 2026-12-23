@@ -1,0 +1,18 @@
+{
+  "repo": "nodejs/node",
+  "about": "JavaScript runtime",
+  "languages": [
+    "JavaScript",
+    "C++"
+  ],
+  "ai_assisted": "limited",
+  "autonomous_agents": "not allowed",
+  "disclosure": "requested",
+  "pr_text": "human-written",
+  "rules": [
+    "New contributors are asked to avoid AI agents.",
+    "AI may not be used to automate fixes for good first issues."
+  ],
+  "policy": "https://github.com/nodejs/node/blob/HEAD/doc/contributing/ai-guidelines.md",
+  "checked": "2026-12-23"
+}

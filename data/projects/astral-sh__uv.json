@@ -1,0 +1,17 @@
+{
+  "repo": "astral-sh/uv",
+  "about": "Python package manager",
+  "languages": [
+    "Rust"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not allowed",
+  "disclosure": "not stated",
+  "pr_text": "human-written",
+  "rules": [
+    "Be ready to explain the change in your own words.",
+    "Quote any AI output and add your own comment on it."
+  ],
+  "policy": "https://github.com/astral-sh/.github/blob/HEAD/AI_POLICY.md",
+  "checked": "2026-12-23"
+}

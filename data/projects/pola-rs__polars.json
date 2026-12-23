@@ -1,0 +1,18 @@
+{
+  "repo": "pola-rs/polars",
+  "about": "DataFrame library",
+  "languages": [
+    "Rust",
+    "Python"
+  ],
+  "ai_assisted": "limited",
+  "autonomous_agents": "not allowed",
+  "disclosure": "required",
+  "pr_text": "human-written",
+  "rules": [
+    "AI-written code only for accepted issues.",
+    "No AI on good first issues."
+  ],
+  "policy": "https://github.com/pola-rs/polars/blob/HEAD/AI_POLICY.md",
+  "checked": "2026-12-23"
+}

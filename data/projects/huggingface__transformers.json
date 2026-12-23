@@ -1,0 +1,18 @@
+{
+  "repo": "huggingface/transformers",
+  "about": "Machine learning models",
+  "languages": [
+    "Python"
+  ],
+  "ai_assisted": "limited",
+  "autonomous_agents": "not stated",
+  "disclosure": "not stated",
+  "pr_text": "not stated",
+  "rules": [
+    "Do not use an agent to hunt for bugs.",
+    "Pick issues tagged contributions-welcome that have no PR.",
+    "Finish one PR before opening another."
+  ],
+  "policy": "https://github.com/huggingface/transformers/blob/HEAD/CONTRIBUTING.md",
+  "checked": "2026-12-23"
+}

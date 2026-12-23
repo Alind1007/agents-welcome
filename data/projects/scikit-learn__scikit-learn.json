@@ -1,0 +1,17 @@
+{
+  "repo": "scikit-learn/scikit-learn",
+  "about": "Machine learning library",
+  "languages": [
+    "Python"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not allowed",
+  "disclosure": "required",
+  "pr_text": "not stated",
+  "rules": [
+    "Skip issues that carry a \"Needs ...\" label.",
+    "Review, understand and test all AI-written code."
+  ],
+  "policy": "https://github.com/scikit-learn/scikit-learn/blob/HEAD/doc/developers/contributing.rst",
+  "checked": "2026-12-23"
+}
