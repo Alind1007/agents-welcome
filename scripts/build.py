@@ -50,11 +50,11 @@ def problems(path, item):
 
 
 def table(items):
-    rows = ["| Project | AI-assisted work | Agents acting alone | Disclosure | PR text | Policy |", "| --- | --- | --- | --- | --- | --- |"]
+    rows = ["| Project | AI-assisted work | Agents acting alone | Disclosure | PR text | Policy | Checked |", "| --- | --- | --- | --- | --- | --- | --- |"]
     for item in items:
         name = "[{0}](https://github.com/{0})<br>{1}".format(item["repo"], item["about"])
         cells = [name, *(item[key].capitalize() if item[key] != "AI allowed if labelled" else item[key] for key in FIELDS)]
-        rows.append("| " + " | ".join(cells) + " | [Read]({}) |".format(item["policy"]))
+        rows.append("| " + " | ".join(cells) + " | [Read]({}) | {} |".format(item["policy"], item["checked"]))
     return "\n".join(rows)
 
 
