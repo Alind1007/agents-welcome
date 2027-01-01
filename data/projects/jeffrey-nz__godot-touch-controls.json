@@ -1,0 +1,18 @@
+{
+  "repo": "jeffrey-nz/godot-touch-controls",
+  "about": "On-screen touch controls for Godot 4",
+  "languages": [
+    "GDScript"
+  ],
+  "ai_assisted": "accepted",
+  "autonomous_agents": "not stated",
+  "disclosure": "not stated",
+  "pr_text": "not stated",
+  "rules": [
+    "Run, test and understand AI-assisted changes before submitting them.",
+    "Run the existing tests first and add a test that fails without a fix.",
+    "Keep each pull request focused on one change; discuss new runtime dependencies first."
+  ],
+  "policy": "https://github.com/jeffrey-nz/.github/blob/main/CONTRIBUTING.md",
+  "checked": "2027-01-01"
+}
